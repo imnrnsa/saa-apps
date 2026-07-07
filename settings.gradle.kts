@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "oza-idgaf"
+rootProject.name = "caa-app"
 include(":app")

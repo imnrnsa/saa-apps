@@ -39,7 +39,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Dashboard UMKM"
+                    android:text="Dashboard HUKUM"
                     android:textColor="@android:color/white"
                     android:textSize="26sp"
                     android:fontFamily="@font/montserrat_bold"
@@ -112,7 +112,7 @@
                             android:id="@+id/tvUserName"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Mitra Oza"
+                            android:text="Annisa"
                             android:textColor="@color/purple_primary"
                             android:textSize="18sp"
                             android:fontFamily="@font/montserrat_bold"
@@ -269,7 +269,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Data UMKM"
+                            android:text="Data HUKUM"
                             android:layout_marginTop="10dp"
                             android:textColor="#333333"
                             android:fontFamily="@font/montserrat_bold"

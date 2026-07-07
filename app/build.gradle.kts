@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.oza_idgaf"
+    namespace = "com.example.caa_app"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.oza_idgaf"
+        applicationId = "com.example.caa_app"
         minSdk = 27
         targetSdk = 34
         versionCode = 1

@@ -139,7 +139,7 @@
                 android:foreground="?attr/selectableItemBackground">
                 <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
                     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="P10" android:textColor="@color/purple_medium" android:textSize="22sp" android:fontFamily="@font/montserrat_bold"/>
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="UMKM Menu" android:textSize="12sp" android:fontFamily="@font/montserrat_regular"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hukum Menu" android:textSize="12sp" android:fontFamily="@font/montserrat_regular"/>
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 

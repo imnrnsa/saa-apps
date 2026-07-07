@@ -8,10 +8,10 @@
     <string name="login_button">Login</string>
     <string name="signup_text">Belum punya akun? Daftar</string>
 
-    <string name="app_name">Oza - Bina Desa</string>
+    <string name="app_name">Annisa - Bina Desa</string>
     <string name="webview_button_text">Lihat Web Bina Desa</string>
     <string name="dashboard_title">Dashboard Bina Desa</string>
-    <string name="login_title">Login UMKM Makanan</string>
+    <string name="login_title">Login HUKUM</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
 
